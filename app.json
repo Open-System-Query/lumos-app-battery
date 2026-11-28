@@ -1,0 +1,16 @@
+{
+  "id": "battery",
+  "name": "Battery",
+  "version": "1.0.0",
+  "category": "System",
+  "brandHex": "#1E6B52",
+  "permissions": [],
+  "services": [
+    "ILumosBatteryService",
+    "ILumosSensorService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Battery.AppModule"
+}
