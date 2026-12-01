@@ -1,6 +1,6 @@
 ﻿# LUMOS-App-Battery
 
-Battery telemetry and power-saving application for [LUMOS](https://github.com/Open-System-Query/LUMOS).
+Battery telemetry and power-saving application for [LUMOS](https://github.com/Open-System-Query/lumos).
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
